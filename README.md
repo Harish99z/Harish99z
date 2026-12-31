@@ -56,7 +56,7 @@ Currently focused on building strong verification fundamentals and developing pr
 **New Product Development Engineer | Kaynes Technology**  
 *April 2025 – May 2026*
 
-- Gained approximately one year of industry experience in New Product Development within the EMS/PCBA domain.
+- Gained one year of industry experience in New Product Development within the EMS/PCBA domain.
 - Worked on new product development activities and supported engineering processes.
 - Collaborated with cross-functional teams and gained exposure to product development workflows and manufacturing environments.
 
