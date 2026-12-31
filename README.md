@@ -1,4 +1,4 @@
-# Hi, I'm Harish 👋
+# Hi, I'm Harish Raibagi 👋
 
 ### Aspiring ASIC Design Verification Engineer | ECE Graduate
 
