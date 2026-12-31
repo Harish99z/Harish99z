@@ -53,7 +53,7 @@ Currently focused on building strong verification fundamentals and developing pr
 
 ## 💼 Professional Experience
 
-**New Product Development Engineer | KPT Technology**  
+**New Product Development Engineer | Kaynes Technology**  
 *April 2025 – May 2026*
 
 - Gained approximately one year of industry experience in New Product Development within the EMS/PCBA domain.
