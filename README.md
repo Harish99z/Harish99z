@@ -18,7 +18,7 @@ Currently focused on building strong verification fundamentals and developing pr
 
 ---
 
-## 🎓 VLSI Training & Development
+## 🎓 VLSI Training
 
 **Advanced VLSI Design & Verification | Maven Silicon**
 
